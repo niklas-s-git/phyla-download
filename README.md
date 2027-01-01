@@ -8,7 +8,7 @@ Interaktive Bestimmungsschlüssel für Windows, Mac und Linux, von Niklas Schwar
 
 | System | Download (Version 1.12.0 Beta) |
 |---|---|
-| **Windows** 10 oder 11 | **[⬇ phyla-Setup.exe](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Setup.exe)** (29 MB) |
+| **Windows** 10 oder 11 | **[⬇ phyla-Setup.exe](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Setup.exe)** (27 MB) |
 | **Mac** mit Apple-Chip (M1 oder neuer), ab macOS 13 | **[⬇ phyla-macOS.dmg](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-macOS.dmg)** (35 MB) |
 | **Linux**: Ubuntu ab 22.04, Debian ab 12, Mint ab 21 | **[⬇ phyla-Linux.deb](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Linux.deb)** (207 MB) |
 | **Linux**: andere, 64 Bit | **[⬇ phyla-Linux.tar.gz](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Linux.tar.gz)** (262 MB) |
@@ -57,7 +57,7 @@ Interactive identification keys for Windows, Mac and Linux, by Niklas Schwarzer.
 
 | System | Download (version 1.12.0 beta) |
 |---|---|
-| **Windows** 10 or 11 | **[⬇ phyla-Setup.exe](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Setup.exe)** (29 MB) |
+| **Windows** 10 or 11 | **[⬇ phyla-Setup.exe](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Setup.exe)** (27 MB) |
 | **Mac** with Apple chip (M1 or newer), macOS 13 or later | **[⬇ phyla-macOS.dmg](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-macOS.dmg)** (35 MB) |
 | **Linux**: Ubuntu 22.04+, Debian 12+, Mint 21+ | **[⬇ phyla-Linux.deb](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Linux.deb)** (207 MB) |
 | **Linux**: others, 64-bit | **[⬇ phyla-Linux.tar.gz](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Linux.tar.gz)** (262 MB) |
@@ -97,7 +97,7 @@ right-click *phyla* › **Open**).
 Prüfsummen / checksums (SHA-256):
 
 ```
-ac7cc5f7fabd1c799d0e120c41020165e3a9d7056bdec19dafeb1bc56db98cfd  phyla-Setup.exe
+3a93658906366844156071ec2b8b6f3dd9212c458fa7b2251522d6f5e5f1e2c7  phyla-Setup.exe
 8c8639ab09c52d24d875e2c6dcdd7318ddac96e6d86570fe9df9eeb9ac3c75ec  phyla-macOS.dmg
 0ba60a76618b2913f09421bc9e5a3aa6d45cb8589107ad9595dce5d0fa21d5a2  phyla-Linux.deb
 3fddaa9339c510f516e49f85847061ec5719a3d0d3f0a8396e77f7da3058891a  phyla-Linux.tar.gz
