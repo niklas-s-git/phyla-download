@@ -97,7 +97,7 @@ right-click *phyla* › **Open**).
 Prüfsummen / checksums (SHA-256):
 
 ```
-6feea36a5e5af871fd823db87aa9c540f293e8e9b18ff8e7c32aed9fd1b57155  phyla-Setup.exe
+d14b454b701438d9eb6eee7c7010d33f20222c8d9c91991088fd7a4aa03315f0  phyla-Setup.exe
 8c8639ab09c52d24d875e2c6dcdd7318ddac96e6d86570fe9df9eeb9ac3c75ec  phyla-macOS.dmg
 0ba60a76618b2913f09421bc9e5a3aa6d45cb8589107ad9595dce5d0fa21d5a2  phyla-Linux.deb
 3fddaa9339c510f516e49f85847061ec5719a3d0d3f0a8396e77f7da3058891a  phyla-Linux.tar.gz
