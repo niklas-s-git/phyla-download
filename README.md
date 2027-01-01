@@ -13,7 +13,7 @@ Interaktive Bestimmungsschlüssel für Windows, Mac und Linux, von Niklas Schwar
 | **Linux**: Ubuntu ab 22.04, Debian ab 12, Mint ab 21 | **[⬇ phyla-Linux.deb](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Linux.deb)** (207 MB) |
 | **Linux**: andere, 64 Bit | **[⬇ phyla-Linux.tar.gz](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Linux.tar.gz)** (262 MB) |
 
-*phyla* ist eine **Beta**: Es enthält noch Fehler, und manches wird sich ändern. Am meisten erprobt ist die Version für Windows. PRÜFE REGELMÄßIG AUF UPDATES.
+*phyla* ist eine **Beta**: Es enthält noch Fehler, und manches wird sich ändern. Am meisten erprobt ist die Version für Windows; sie ist auch neuer als die für Mac und Linux. PRÜFE REGELMÄßIG AUF UPDATES.
 
 Der Code wurde fast ausschließlich von Claude Opus 5.5 und 5.6 geschrieben. Ideen zur Funktionsweise und Layout stammen von mir. 
 
@@ -62,8 +62,8 @@ Interactive identification keys for Windows, Mac and Linux, by Niklas Schwarzer.
 | **Linux**: Ubuntu 22.04+, Debian 12+, Mint 21+ | **[⬇ phyla-Linux.deb](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Linux.deb)** (207 MB) |
 | **Linux**: others, 64-bit | **[⬇ phyla-Linux.tar.gz](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Linux.tar.gz)** (262 MB) |
 
-*phyla* is a **beta**: it still contains bugs, and some things will change. The Windows version is the best tested.
-CHECK FOR UPDATES REGULARLY.  
+*phyla* is a **beta**: it still contains bugs, and some things will change. The Windows version is the best tested
+and also newer than the ones for Mac and Linux. CHECK FOR UPDATES REGULARLY.  
 
 The code was almost exclusively written by Claude Opus 5.5 and 5.6. Ideas about functions and layout are my own. 
 
@@ -97,7 +97,7 @@ right-click *phyla* › **Open**).
 Prüfsummen / checksums (SHA-256):
 
 ```
-3a93658906366844156071ec2b8b6f3dd9212c458fa7b2251522d6f5e5f1e2c7  phyla-Setup.exe
+6feea36a5e5af871fd823db87aa9c540f293e8e9b18ff8e7c32aed9fd1b57155  phyla-Setup.exe
 8c8639ab09c52d24d875e2c6dcdd7318ddac96e6d86570fe9df9eeb9ac3c75ec  phyla-macOS.dmg
 0ba60a76618b2913f09421bc9e5a3aa6d45cb8589107ad9595dce5d0fa21d5a2  phyla-Linux.deb
 3fddaa9339c510f516e49f85847061ec5719a3d0d3f0a8396e77f7da3058891a  phyla-Linux.tar.gz
