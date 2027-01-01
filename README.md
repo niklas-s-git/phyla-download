@@ -8,7 +8,7 @@ Interaktive Bestimmungsschlüssel für Windows, von Niklas Schwarzer.
 
 **[⬇ phyla für Windows herunterladen](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Setup.exe)** (Version 1.12.0 Beta, 27 MB, Windows 10 oder 11)
 
-*phyla* ist eine **Beta**: Es kann noch Fehler enthalten, und manches wird sich ändern.
+*phyla* ist eine **Beta**: Es enthält noch Fehler, und manches wird sich ändern.
 
 ## Was *phyla* kann
 
@@ -18,8 +18,9 @@ Interaktive Bestimmungsschlüssel für Windows, von Niklas Schwarzer.
 - **Lernen** mit Karteikarten zu den Taxa
 - **Stammbäume** zeichnen, importieren und mit Schlüsseln vergleichen
 
-Mitgeliefert werden 18 Schlüssel zu den europäischen Insektenordnungen und vielen ihrer Familien, mit Erlaubnis von
-Dr. E. Weber (Universität Tübingen).
+Mitgeliefert werden 18 Schlüssel zu den europäischen Insektenordnungen und zugehörigen Familien. 
+
+Der Code wurde fast ausschließlich von Claude Opus 5.5 und 5.6 geschrieben. 
 
 ## Installieren
 
@@ -50,7 +51,7 @@ Interactive identification keys for Windows, by Niklas Schwarzer.
 
 **[⬇ Download phyla for Windows](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Setup.exe)** (version 1.12.0 beta, 27 MB, Windows 10 or 11)
 
-*phyla* is a **beta**: it may still contain bugs, and some things will change.
+*phyla* is a **beta**: it still contains bugs, and some things will change.
 
 - **Identify** with dichotomous or matrix keys, with pictures and information on the taxa
 - **Log** your identifications with photos and localities, export as CSV and PDF
@@ -58,8 +59,9 @@ Interactive identification keys for Windows, by Niklas Schwarzer.
 - **Learn** taxa with flashcards
 - **Draw phylogenetic trees**, import them and compare them with keys
 
-It comes with 18 keys (in German) to the European insect orders and many of their families, included with permission from
-Dr. E. Weber (University of Tübingen).
+It comes with 18 keys (in German) to the European insect orders and their respective families.
+
+The code was almost exclusively written by Claude Opus 5.5 and 5.6. 
 
 **Install:** download and open `phyla-Setup.exe`; no administrator rights needed. If Windows says it "protected your PC",
 that is because *phyla* is not digitally signed yet: choose **More info › Run anyway**.
