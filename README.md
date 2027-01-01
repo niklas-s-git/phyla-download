@@ -13,7 +13,7 @@ Interaktive Bestimmungsschlüssel für Windows, Mac und Linux, von Niklas Schwar
 | **Linux**: Ubuntu ab 22.04, Debian ab 12, Mint ab 21 | **[⬇ phyla-Linux.deb](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Linux.deb)** (207 MB) |
 | **Linux**: andere, 64 Bit | **[⬇ phyla-Linux.tar.gz](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Linux.tar.gz)** (262 MB) |
 
-*phyla* ist eine **Beta**: Es enthält noch Fehler, und manches wird sich ändern. Am meisten erprobt ist die Version für Windows.
+*phyla* ist eine **Beta**: Es enthält noch Fehler, und manches wird sich ändern. Am meisten erprobt ist die Version für Windows. PRÜFE REGELMÄßIG AUF UPDATES.
 
 Der Code wurde fast ausschließlich von Claude Opus 5.5 und 5.6 geschrieben. Ideen zur Funktionsweise und Layout stammen von mir. 
 
@@ -63,6 +63,7 @@ Interactive identification keys for Windows, Mac and Linux, by Niklas Schwarzer.
 | **Linux**: others, 64-bit | **[⬇ phyla-Linux.tar.gz](https://github.com/niklas-s-git/phyla-download/releases/latest/download/phyla-Linux.tar.gz)** (262 MB) |
 
 *phyla* is a **beta**: it still contains bugs, and some things will change. The Windows version is the best tested.
+CHECK FOR UPDATES REGULARLY.  
 
 The code was almost exclusively written by Claude Opus 5.5 and 5.6. Ideas about functions and layout are my own. 
 
